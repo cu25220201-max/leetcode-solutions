@@ -1,36 +1,42 @@
 
 class Solution {
 public:
-    unordered_map<int, int> indexMap;
-    int preIndex = 0;
 
-    TreeNode* helper(vector<int>& preorder, int left, int right) {
-        if (left > right) {
-            return nullptr;
+    unordered_map<int, int> mp;
+    int preorderIndex = 0;
+
+    TreeNode* buildTree(vector<int>& preorder,
+                        vector<int>& inorder) {
+
+        
+        for (int i = 0; i < inorder.size(); i++) {
+            mp[inorder[i]] = i;
         }
 
-        
-        int rootVal = preorder[preIndex++];
-
-        TreeNode* root = new TreeNode(rootVal);
-
-        
-        int mid = indexMap[rootVal];
-
-        
-        root->left = helper(preorder, left, mid - 1);
-        root->right = helper(preorder, mid + 1, right);
-
-        return root;
+        return construct(preorder, 0, inorder.size() - 1);
     }
 
-    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-        for (int i = 0; i < inorder.size(); i++) {
-            indexMap[inorder[i]] = i;
-        }
+    TreeNode* construct(vector<int>& preorder,
+                        int left, int right) {
 
-        preIndex = 0;
+        
+        if (left > right)
+            return NULL;
 
-        return helper(preorder, 0, inorder.size() - 1);
+        
+        int rootValue = preorder[preorderIndex++];
+
+        TreeNode* root = new TreeNode(rootValue);
+
+        
+        int mid = mp[rootValue];
+
+        
+        root->left = construct(preorder, left, mid - 1);
+
+        
+        root->right = construct(preorder, mid + 1, right);
+
+        return root;
     }
 };
