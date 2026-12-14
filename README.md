@@ -388,6 +388,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0104-maximum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0112-path-sum) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Prefix Sum
 |  |
@@ -417,6 +418,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0104-maximum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0112-path-sum) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -441,6 +443,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0112-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
@@ -461,6 +464,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0112-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
