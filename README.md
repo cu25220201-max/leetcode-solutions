@@ -414,6 +414,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0100-same-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -436,6 +437,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -454,6 +456,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
