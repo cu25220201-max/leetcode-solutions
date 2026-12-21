@@ -79,6 +79,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## String
 |  |
@@ -116,6 +117,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0115-distinct-subsequences](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Sliding Window
 |  |
@@ -418,6 +420,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Prefix Sum
 |  |
@@ -526,4 +529,5 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
