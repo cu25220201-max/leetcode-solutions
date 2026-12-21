@@ -171,6 +171,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Binary Search
 |  |
@@ -236,6 +237,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0097-interleaving-string](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Manacher
 |  |
