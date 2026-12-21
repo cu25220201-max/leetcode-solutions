@@ -80,6 +80,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
+| [0128-longest-consecutive-sequence](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## String
 |  |
@@ -181,6 +182,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Binary Search
 |  |
@@ -530,4 +532,8 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | ------- |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
