@@ -458,6 +458,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -488,6 +489,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Tree
 |  |
 | ------- |
@@ -514,6 +516,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Search Tree
 |  |
 | ------- |
