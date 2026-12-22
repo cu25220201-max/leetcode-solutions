@@ -119,6 +119,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0125-valid-palindrome](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Sliding Window
 |  |
@@ -256,6 +257,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Manacher
 |  |
@@ -306,6 +308,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0095-unique-binary-search-trees-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
