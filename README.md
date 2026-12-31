@@ -188,6 +188,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0128-longest-consecutive-sequence](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0135-candy) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Binary Search
 |  |
@@ -276,6 +277,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0055-jump-game](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0135-candy) |
 ## Trie
 |  |
 | ------- |
