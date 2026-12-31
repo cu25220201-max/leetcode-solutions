@@ -85,6 +85,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0133-clone-graph](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## String
 |  |
@@ -126,6 +127,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Sliding Window
 |  |
@@ -196,6 +198,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0136-single-number](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Binary Search
 |  |
@@ -271,6 +274,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [3225-maximum-score-from-grid-operations](https://github.com/cu25220201-max/leetcode-solutions/tree/master/3225-maximum-score-from-grid-operations) |
 ## Manacher
 |  |
@@ -291,6 +295,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | ------- |
 | [0014-longest-common-prefix](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -325,6 +330,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | [0113-path-sum-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [1096-brace-expansion-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
@@ -462,6 +468,7 @@ All solutions in this repository are auto-pushed directly from LeetCode upon sub
 | ------- |
 | [0070-climbing-stairs](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/cu25220201-max/leetcode-solutions/tree/master/0140-word-break-ii) |
 ## Bubble Sort
 |  |
 | ------- |
